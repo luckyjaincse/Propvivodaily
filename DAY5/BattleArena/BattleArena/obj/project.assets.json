@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\student\\Desktop\\PROPVIVO DAILY\\BattleArena\\BattleArena\\BattleArena.csproj",
+      "projectUniqueName": "C:\\Users\\student\\Desktop\\PROPVIVO DAILY\\DAY5\\BattleArena\\BattleArena\\BattleArena.csproj",
       "projectName": "BattleArena",
-      "projectPath": "C:\\Users\\student\\Desktop\\PROPVIVO DAILY\\BattleArena\\BattleArena\\BattleArena.csproj",
+      "projectPath": "C:\\Users\\student\\Desktop\\PROPVIVO DAILY\\DAY5\\BattleArena\\BattleArena\\BattleArena.csproj",
       "packagesPath": "C:\\Users\\student\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\student\\Desktop\\PROPVIVO DAILY\\BattleArena\\BattleArena\\obj\\",
+      "outputPath": "C:\\Users\\student\\Desktop\\PROPVIVO DAILY\\DAY5\\BattleArena\\BattleArena\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
