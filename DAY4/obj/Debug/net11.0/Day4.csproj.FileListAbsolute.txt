@@ -1,0 +1,17 @@
+C:\Users\student\Desktop\Propvivo_Daily\Day4\bin\Debug\net11.0\Day4.exe
+C:\Users\student\desktop\Propvivo_Daily\Day4\bin\Debug\net11.0\Day4.deps.json
+C:\Users\student\desktop\Propvivo_Daily\Day4\bin\Debug\net11.0\Day4.runtimeconfig.json
+C:\Users\student\desktop\Propvivo_Daily\Day4\bin\Debug\net11.0\Day4.runtimeconfig.dev.json
+C:\Users\student\Desktop\Propvivo_Daily\Day4\bin\Debug\net11.0\Day4.dll
+C:\Users\student\Desktop\Propvivo_Daily\Day4\bin\Debug\net11.0\Day4.pdb
+C:\Users\student\Desktop\Propvivo_Daily\Day4\obj\Debug\net11.0\Day4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\Desktop\Propvivo_Daily\Day4\obj\Debug\net11.0\Day4.AssemblyInfoInputs.cache
+C:\Users\student\Desktop\Propvivo_Daily\Day4\obj\Debug\net11.0\Day4.AssemblyInfo.cs
+C:\Users\student\Desktop\Propvivo_Daily\Day4\obj\Debug\net11.0\Day4.csproj.CoreCompileInputs.cache
+C:\Users\student\Desktop\Propvivo_Daily\Day4\obj\Debug\net11.0\Day4.dll
+C:\Users\student\Desktop\Propvivo_Daily\Day4\obj\Debug\net11.0\refint\Day4.dll
+C:\Users\student\Desktop\Propvivo_Daily\Day4\obj\Debug\net11.0\Day4.pdb
+C:\Users\student\desktop\Propvivo_Daily\Day4\obj\Debug\net11.0\Day4.genruntimeconfig.cache
+C:\Users\student\desktop\Propvivo_Daily\Day4\obj\Debug\net11.0\ref\Day4.dll
+C:\Users\student\desktop\Propvivo_Daily\Day4\obj\Debug\net11.0\Day4.csproj.Up2Date
+C:\Users\student\Desktop\Propvivo_Daily\Day4\obj\Debug\net11.0\Day4.sourcelink.json
