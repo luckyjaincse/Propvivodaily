@@ -8,24 +8,32 @@
     "net11.0": []
   },
   "packageFolders": {
-    "C:\\Users\\student\\.nuget\\packages\\": {}
+    "C:\\Users\\student\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\student\\desktop\\Propvivo_Daily\\Day4\\Day4.csproj",
+      "projectUniqueName": "C:\\Users\\student\\Desktop\\PROPVIVO DAILY\\DAY4\\Day4.csproj",
       "projectName": "Day4",
-      "projectPath": "C:\\Users\\student\\desktop\\Propvivo_Daily\\Day4\\Day4.csproj",
+      "projectPath": "C:\\Users\\student\\Desktop\\PROPVIVO DAILY\\DAY4\\Day4.csproj",
       "packagesPath": "C:\\Users\\student\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\student\\desktop\\Propvivo_Daily\\Day4\\obj\\",
+      "outputPath": "C:\\Users\\student\\Desktop\\PROPVIVO DAILY\\DAY4\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "C:\\Users\\student\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\student\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
         "net11.0"
       ],
       "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
