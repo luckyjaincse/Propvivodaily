@@ -1,0 +1,17 @@
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\obj\Debug\net11.0\DAY6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\obj\Debug\net11.0\DAY6.AssemblyInfoInputs.cache
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\obj\Debug\net11.0\DAY6.AssemblyInfo.cs
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\obj\Debug\net11.0\DAY6.csproj.CoreCompileInputs.cache
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\obj\Debug\net11.0\DAY6.sourcelink.json
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\bin\Debug\net11.0\DAY6.exe
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\bin\Debug\net11.0\DAY6.deps.json
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\bin\Debug\net11.0\DAY6.runtimeconfig.json
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\bin\Debug\net11.0\DAY6.runtimeconfig.dev.json
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\bin\Debug\net11.0\DAY6.dll
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\bin\Debug\net11.0\DAY6.pdb
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\obj\Debug\net11.0\DAY6.dll
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\obj\Debug\net11.0\refint\DAY6.dll
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\obj\Debug\net11.0\DAY6.pdb
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\obj\Debug\net11.0\DAY6.genruntimeconfig.cache
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\obj\Debug\net11.0\ref\DAY6.dll
+C:\Users\student\Desktop\PROPVIVO DAILY\DAY6\obj\Debug\net11.0\DAY6.csproj.Up2Date
