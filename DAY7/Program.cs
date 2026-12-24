@@ -19,7 +19,7 @@ class Program
         //bool isAllAreAdults = result.isAllAreAdults;
 
         //Console.WriteLine($"Has Low GPA: {hasLowGpa}");
-        //Console.WriteLine($"Are All Students Adults: {isAllAreAdults}");
+        //Console.WriteLine($"Are All Students Adults: {isAllAreAdults}"). ;
 
         //Queryable 12
         //var result = studentService.RemoveDuplicates();
